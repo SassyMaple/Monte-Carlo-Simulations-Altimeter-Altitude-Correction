@@ -1,0 +1,48 @@
+Rocket Name,ARES-L-P
+Firmware,09afed1 11/05/2024 16:55:57
+Serial number,SN1772 ARES-L-P
+Max Altitude,28459.83 feet
+Max velocity,1966.02 feet/sec
+Pad altitude ASL,2945.83 feet
+Launch date,13-June-25
+Launch time,02:52:26.495
+Time to first burnout,3.6 sec
+Time to Apo channel fire,41.6 sec
+Time to gyro overload,42.0 sec
+Time to third channel fire,44.7 sec
+Time to main channel fire,252.1 sec
+Time to fourth channel fire,262.4 sec
+Launch rod angle,8.1 deg
+Tilt angle at burnout,23.5 deg
+Roll rate at burnout,369.5 deg/sec
+Thrust tilt efficiency,92.91%
+Number of ascent rolls,9.625
+Horiz. velocity at apogee,185.6 feet/sec
+Inertial navigation max alt,30102.5 feet
+Max motor burn acceleration,24.5 Gs
+Peak drag deceleration,4.4 Gs
+Apo channel max accel,145.0 Gs
+Main channel max accel,5.9 Gs
+3rd channel max accel,1.4 Gs
+4th channel max accel,5.8 Gs
+Max landing accel,365.7 Gs
+Drogue descent rate,-97.6 feet/sec
+Main chute deploy altitude,1497.5 feet
+Main chute descent rate,-104.7 feet
+Landing Time,02:57:00.935
+Temperature on pad,123.4 F
+Max Temperature,124.2 F
+Min Temperature,108.73 F
+Battery voltage on pad,8.45 V
+Min Battery voltage,3.25 V
+Battery voltage at landing,8.4 V
+Build date,05-Nov-24
+Build time,07:55:57.000
+Flight number,3
+Direction of 1st motion,-0.9999,-0.0016,0.0160
+Gravity direction on pad,-0.9877,0.0322,0.1529
+Low-G accel pad offset,-0.0115,0.0004,0.0018
+Hi-G accel pad offset,0.74,1.05,-0.90
+Pad gyro rates (deg/sec),-0.31,0.63,0.35
+Pad Hi-G accel,-0.25,1.09,-0.75
+Pad Low-G Accel,-1.00,0.03,0.15
